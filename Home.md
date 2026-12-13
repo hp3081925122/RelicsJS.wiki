@@ -9,6 +9,7 @@
 | Minecraft | Loader | Target Relics Version | KubeJS |
 |---|---|---|---|
 | `1.21.1` | NeoForge | `0.12.13+` (`OctoLib` + `Curios`) | KubeJS 7 |
+| `1.20.1` | Forge | `0.8.0.13+` (`OctoLib` + `Curios`) | KubeJS 6 |
 
 ## Documentation Pages
 

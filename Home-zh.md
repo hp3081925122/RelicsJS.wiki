@@ -9,6 +9,7 @@
 | Minecraft | 加载器 | 目标 Relics 版本 | KubeJS |
 |---|---|---|---|
 | `1.21.1` | NeoForge | `0.12.13+`（依赖 `OctoLib` + `Curios`） | KubeJS 7 |
+| `1.20.1` | Forge | `0.8.0.13+`（依赖 `OctoLib` + `Curios`） | KubeJS 6 |
 
 ## 文档导航
 
